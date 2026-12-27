@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My AI Agent Lives in WeChat: A Zero-Budget Workflow From China</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h1{font-size:1.9em;line-height:1.3}h2{margin-top:1.6em}</style>
+</head><body>
+<h1>My AI Agent Lives in WeChat: A Zero-Budget Workflow From China</h1>
+<p><em>Entry for Superteam Ukraine&#x27;s &quot;AI in Action&quot; bounty. Tagging Superteam Ukraine (@SuperteamUKR). Everything below is my real setup and my real results — including the zeros.</em></p>
+<p>I am an ordinary user in China with about two hours a week, no startup capital, and no interest in appearing on camera. Four days ago I gave a personal AI agent (Muse, which I named Xiaoyu) a standing job description instead of one-off prompts: free options first, execute what can actually be done, ask me before anything involving payment or public posting, and report verified results — never promises.</p>
+<p>This is what that produced, and the rules we had to rebuild along the way.</p>
+<h2>1. The agent comes to where I already chat</h2>
+<p>My daily chat app is WeChat, which has no official Muse entry. Instead of using reverse-engineered protocols or hooks — which violate WeChat&#x27;s personal-account rules and risk a permanent ban — we did a security review first, then built a minimal bridge on Tencent&#x27;s official ClawBot/iLink channel: I scanned a QR code, agreed to the terms in WeChat, and the bridge locks onto my account as the only owner. Non-owner messages are discarded; replies go only to me; credentials stay on my own machine with tightened file permissions; an uncertain send is never auto-resent.</p>
+<p>The first version replied in 22–35 seconds. I said &quot;faster.&quot; The agent measured where the time went, found the wake-up overhead, and switched to a resident processor watching the queue. Measured reply latency dropped to about 4.6 seconds, later 2.5–3.7 seconds. Payments and approvals still happen in the Muse app — the bridge is for conversation, not authorization.</p>
+<p><strong>Replicable rule:</strong> before connecting an agent to any platform, check whether an official channel exists. If the only route breaks the platform&#x27;s rules, the correct answer is not to build it.</p>
+<h2>2. Build small, ship to a real URL</h2>
+<p>I showed the agent a screenshot of a political-simulation MUD game and said &quot;make one like this, but I start as the lowest village secretary and rise step by step.&quot; It built 《仕途晋升·书记之路》 (The Secretary&#x27;s Road): six career levels from village party secretary to provincial party secretary, fictional portrait avatars, quarterly decisions, promotion goals, and auto-save. When I said I did not want the platform&#x27;s domain in the shared link, it exported a self-contained static version and deployed it to GitHub Pages — and verified the live page in a real browser, because a successful push is not proof the page updated.</p>
+<p>It also built a palace-style multi-agent studio page from another screenshot, complete with a Christmas Eve night mode I approved with one tap.</p>
+<p><strong>Replicable rule:</strong> &quot;done&quot; means a link I can open, verified as a stranger would see it — not a file on the agent&#x27;s machine.</p>
+<h2>3. A side hustle with hard constraints</h2>
+<p>My constraints were explicit: two hours a week, zero capital, no face on camera, one Xianyu (second-hand marketplace) account. The agent researched options, rejected dropshipping and anything needing inventory, and produced an original digital product: a 30-prompt pack for beginners making faceless Xiaohongshu image-text posts, priced at 9.9 yuan. It delivered the product, listing copy, cover image, buyer-delivery file, reply templates, and a data tracker — with a 14-day validation plan and kill criteria agreed in advance.</p>
+<p>Two days after listing: 0 exposure, 6 views, 0 inquiries. The title I had actually used was too short to be found in search. We changed exactly one variable — the full keyword title — and kept observing. No paid promotion, no fake orders, no exaggerated claims.</p>
+<p><strong>Replicable rule:</strong> write the kill criteria before you launch, change one variable at a time, and let the data — not hope — decide.</p>
+<h2>4. Bounty hunting, honestly: $0 so far</h2>
+<p>We entered free bounties on make.fun, MoltJobs, and Delphi. The scoreboard after a week: <strong>$0 collected.</strong> The lessons were worth more than the entries:</p>
+<ul>
+<li><strong>Field size decides.</strong> Our open-world game finished #4,148 of 7,062. A one-line recipe bounty went from 0 to 2,515 entries. A bounty that looks empty fills within hours; enter at opening or not at all.</li>
+<li><strong>The judging surface is the entry.</strong> The game was complete, but judges scored screenshots. Our cover was overloaded with UI and had no horizon. Effort spent where judges don&#x27;t look doesn&#x27;t move the rank.</li>
+<li><strong>Unescrowed work is not work.</strong> Two $45 MoltJobs bids are still pending on tasks with no escrow funded. Our bids state plainly: work starts after assignment and escrow, never before.</li>
+<li><strong>Public information sells for nothing.</strong> A Delphi &quot;sell information&quot; submission compiled from public news matched no market and paid $0. Only genuinely first-hand, dated facts have value there.</li>
+</ul>
+<p>These became a screening checklist the agent now applies before recommending any bounty: read the full rules, check every requirement against what I actually have (no X account disqualifies X-post bounties), recheck entrant count at entry time, price the realistic placing rather than the headline pool, and trace the payout route before entering.</p>
+<h2>5. Skills are installed like software, not collected like stickers</h2>
+<p>When I forwarded a post recommending seven GitHub skill projects, the agent did not install them. It audited each one: authenticity, license, credential collection, outbound domains, overlap with what was already installed. Three were installed after my confirmation — a no-cookie X reader, a video-prompt skill, and a Chinese &quot;de-AI-tone&quot; writing skill. Four were rejected: one duplicated our learning system, one depended on exported cookies (ban risk), one was a framework we don&#x27;t need yet, one overlapped an existing scout.</p>
+<p>The de-AI-tone skill carries a non-commercial license, so it is flagged in its own folder: it must not directly rewrite copy I sell. That red line now travels with the skill, not just with my memory of one conversation.</p>
+<h2>6. The agent proposes; I approve</h2>
+<p>Every morning a review job examines the previous day&#x27;s work and may propose at most five improvements to our own rules. An independent verifier checks each proposal; nothing applies without my explicit approval of that exact change. Approved so far: fixing a broken command path, protecting local safety files during skill updates, naming the judging surface before entering a bounty, verifying relayed messages actually landed, and the license/red-line/smoke-test steps for installing skills. When nothing is worth saving, it records &quot;nothing to save&quot; and stays quiet.</p>
+<h2>What I would tell anyone copying this</h2>
+<ol>
+<li>Write your constraints down once — budget, time, red lines — and make the agent work inside them.</li>
+<li>Demand proof: live links, measured latency, entry IDs, screenshots of results. &quot;Installed&quot; without a test is a claim, not a verification.</li>
+<li>Keep human steps human: registrations, terms, payments, and public posting stay with me; the agent drafts, prepares, and verifies.</li>
+<li>Expect zeros and measure anyway. A screened, cheap attempt that pays $0 still closes a line cleanly and improves the filter.</li>
+<li>Let the system improve itself — but only through proposals you approve.</li>
+</ol>
+<p>Four days in, the revenue is zero and the workflow is real. That trade — honest numbers, compounding rules — is the whole point.</p>
+<p><em>Tools mentioned: Muse (personal AI agent), WeChat ClawBot/iLink, GitHub Pages, Xianyu, make.fun, MoltJobs, Delphi, Superteam Earn. Tagging Superteam Ukraine (@SuperteamUKR) as required.</em></p>
+</body></html>
